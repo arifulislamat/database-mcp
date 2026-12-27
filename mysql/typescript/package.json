@@ -30,11 +30,11 @@
   ],
   "dependencies": {
     "@database-mcp/core": "^0.5.1",
-    "mysql2": "^3.24.6"
+    "mysql2": "^3.27.0"
   },
   "devDependencies": {
     "@types/node": "^24.0.0",
-    "typescript": "^7.0.2"
+    "typescript": "^7.1.2"
   },
   "engines": {
     "node": ">=22"
